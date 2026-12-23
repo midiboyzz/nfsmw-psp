@@ -1,0 +1,6 @@
+# Only the presentation and its pictures belong here.
+*
+!.gitignore
+!README.md
+!capturas/
+!capturas/*.png
