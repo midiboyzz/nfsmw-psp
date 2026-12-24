@@ -1,120 +1,122 @@
-# Need for Speed: Most Wanted (2005) para PSP
+# Need for Speed: Most Wanted (2005) for PSP
 
-![Estado](https://img.shields.io/badge/estado-en%20desarrollo-orange)
-![Consola](https://img.shields.io/badge/consola-PSP--2000%20%7C%20PSP--3000-blue)
-![Juego completo](https://img.shields.io/badge/juego%20completo-~45%25%20(estimado)-red)
-![Ciudad en consola](https://img.shields.io/badge/ciudad%20en%20PSP%20real-~21%20FPS-yellow)
-![Objetivo](https://img.shields.io/badge/objetivo-30%20FPS%20constantes-green)
+**English** | [Español](README.es.md)
 
-Port no oficial de la versión de PlayStation 2 a PSP. Funciona la lógica del juego original (física, inteligencia de los rivales, policía, menús y guiones de la historia), adaptada a la consola. No es un motor nuevo ni una imitación.
+![Status](https://img.shields.io/badge/status-in%20development-orange)
+![Console](https://img.shields.io/badge/console-PSP--2000%20%7C%20PSP--3000-blue)
+![Full game](https://img.shields.io/badge/full%20game-~45%25%20(estimate)-red)
+![City on a real PSP](https://img.shields.io/badge/city%20on%20a%20real%20PSP-~21%20FPS-yellow)
+![Goal](https://img.shields.io/badge/goal-steady%2030%20FPS-green)
 
-> **En desarrollo.** No hay descarga y este repositorio todavía no contiene código: solo muestra el avance.
+An unofficial port of the **PlayStation 2** version to the PSP. It runs the logic of the original game (physics, rival AI, police, menus and story scripts), adapted to the console. It is not a new engine, and it is not related to *Need for Speed: Most Wanted 5-1-0*, the official PSP game.
 
-![Carrera contra Razor](capturas/54-luz-coche-carrera.png)
+> **In development.** There is no download, and this repository has no code yet: it only shows the progress.
 
-*Las capturas son del emulador PPSSPP, a la resolución de la PSP (480x272).*
+![Race against Razor](capturas/54-luz-coche-carrera.png)
 
-## Avance (24 de diciembre de 2026)
+*The pictures come from the PPSSPP emulator, at the resolution of the PSP (480x272).*
 
-| Parte | Estimación |
+## Progress (24 December 2026)
+
+| Part | Estimate |
 |---|---|
-| Una carrera jugable | 80 % |
-| Juego completo, con sonido y escenas | 45 % |
+| One playable race | 80 % |
+| Full game, with sound and cutscenes | 45 % |
 
-Son estimaciones, no medidas. Quedan 348 funciones y datos por escribir:
+These are estimates, not measurements. 346 functions and data tables are still to be written:
 
-| Tema | Pendientes |
+| Topic | Pending |
 |---|---|
-| Sonido y voces | 110 |
-| Juego | 103 |
-| No se usan en PSP (volante, teclado, red, depuración) | 65 |
-| Tarjeta de memoria de PS2 | 26 |
-| Escenas y animación | 25 |
-| Vídeos | 19 |
+| Sound and voices | 110 |
+| Game | 101 |
+| Not used on PSP (wheel, keyboard, network, debugging) | 65 |
+| PS2 memory card | 26 |
+| Cutscenes and animation | 25 |
+| Videos | 19 |
 
-## Rendimiento en una PSP-2000 real
+## Performance on a real PSP-2000
 
-Primeras pruebas en la consola, el 24 de diciembre de 2026. El objetivo son 30 FPS constantes: 33,3 ms por fotograma.
+First tests on the console, 24 December 2026. The goal is a steady 30 FPS: 33.3 ms per frame.
 
-| Prueba | Resultado |
+| Test | Result |
 |---|---|
-| Conducción automática por la ciudad (18 000 fotogramas) | 21 FPS de media, entre 18 y 30, sin cuelgues |
-| Procesador, en esa misma prueba | 39 ms de media por fotograma |
-| Chip gráfico, en un cruce lleno (56 693 vértices) | 19 ms por fotograma |
-| Peor tirón al entrar en una zona nueva | 208 ms |
+| Automatic drive through the city (18,000 frames) | 21 FPS on average, between 18 and 30, no crashes |
+| Processor, same test | 39 ms per frame on average |
+| Graphics chip, crowded crossing (56,693 vertices) | 19 ms per frame |
+| Worst hitch when a new area loads | 208 ms |
 
-El chip gráfico ya cabe en 30 FPS. El límite es el procesador, y ahí se centra el trabajo actual.
+The graphics chip already fits in 30 FPS. The processor is the limit, and the current work is there. The optimisations made after this test have not been measured on the console yet.
 
-Los datos del juego se leyeron desde un PC por USB: los tiempos de carga con una tarjeta de memoria están sin medir.
+The game data was read from a PC over USB: loading times from a memory stick have not been measured.
 
-## Estado por partes
+## Status by part
 
-| Parte | Estado |
+| Part | Status |
 |---|---|
-| Arranque, título y menú principal | ✅ Funciona |
-| Garaje 3D | ✅ Funciona |
-| Conducción libre, con tráfico | ✅ Funciona |
-| Nitro y cámara lenta | ✅ Funciona |
-| Compra del primer coche | ✅ Funciona |
-| Guardado con el sistema de la PSP | ✅ Funciona |
-| Prólogo de la historia | 🟡 Completado en pruebas automáticas; falta jugarlo entero a mano |
-| Rivales y Lista Negra | 🟡 En pruebas |
-| Persecuciones, arresto y multa | 🟡 En pruebas |
-| Tienda de mejoras | 🟡 En pruebas |
-| Choques, objetos rompibles, chispas y humo | 🟡 En pruebas |
-| Luz de los coches | 🟡 Funciona; falta compararla con el original |
-| Cámaras y marcador | 🟡 Funcionan; retrovisor sin imagen |
-| Escenas de la historia | 🟡 Una comprobada, sin voces |
-| Rendimiento | 🟡 En optimización |
-| Sonido, voces y vídeos | 🔴 Pendiente |
-| Reflejos y lluvia | 🔴 Pendiente |
+| Boot, title screen and main menu | ✅ Works |
+| 3D garage | ✅ Works |
+| Free roam, with traffic | ✅ Works |
+| Nitrous and Speedbreaker | ✅ Works |
+| Buying the first car | ✅ Works |
+| Saving with the PSP system | ✅ Works |
+| Story prologue | 🟡 Completed in automatic tests; not yet played through by hand |
+| Rivals and Blacklist | 🟡 In testing |
+| Pursuits, arrest and fine | 🟡 In testing |
+| Upgrade shop | 🟡 In testing |
+| Collisions, breakable objects, sparks and smoke | 🟡 In testing |
+| Car lighting | 🟡 Works; still to be compared with the original |
+| Cameras and HUD | 🟡 Work; the mirror has no picture |
+| Story cutscenes | 🟡 One checked, without voices |
+| Performance | 🟡 Being optimised |
+| Sound, voices and videos | 🔴 To do |
+| Reflections and rain | 🔴 To do |
 
-## Capturas
+## Pictures
 
 | | |
 |---|---|
-| ![Salida de una carrera](capturas/17-hud-en-carrera.png) | ![Conducción libre](capturas/25-ciudad-libre.png) |
-| Salida de una carrera | Conducción libre en Rosewood |
-| ![Policía](capturas/20-policia.png) | ![Persecución](capturas/49-patrulla-volcada-con-piezas-colgando.png) |
-| Policía en la ciudad | Persecución, con una patrulla volcada |
-| ![Concesionario](capturas/35-concesionario.png) | ![Tienda](capturas/50-tienda-kit-de-carroceria.png) |
-| Compra del primer coche | Kits de carrocería en la tienda |
+| ![Start of a race](capturas/17-hud-en-carrera.png) | ![Free roam](capturas/25-ciudad-libre.png) |
+| Start of a race | Free roam in Rosewood |
+| ![Police](capturas/20-policia.png) | ![Pursuit](capturas/49-patrulla-volcada-con-piezas-colgando.png) |
+| Police in the city | Pursuit, with a police car on its side |
+| ![Car dealer](capturas/35-concesionario.png) | ![Shop](capturas/50-tienda-kit-de-carroceria.png) |
+| Buying the first car | Body kits in the shop |
 
-![Menú principal](capturas/55-luz-coche-menu.png)
+![Main menu](capturas/55-luz-coche-menu.png)
 
-*Menú principal, con el garaje en 3D.*
+*Main menu, with the 3D garage.*
 
-## Cómo se trabaja
+## How it is made
 
-1. Parte del código viene de una descompilación pública incompleta. Lo que falta se escribe estudiando el juego original.
-2. La gráfica, los mandos, el guardado y la lectura de datos se escriben de nuevo para la PSP.
-3. Cada cambio se prueba con partidas automáticas en PPSSPP, que miden tiempo, memoria y errores.
-4. La velocidad se mide después en la consola: el emulador no imita todos sus costes.
+1. Part of the code comes from a public, unfinished decompilation. What is missing is written by studying the original game.
+2. Graphics, controls, saving and data loading are written again for the PSP.
+3. Every change is tested with automatic games in PPSSPP, which measure time, memory and errors.
+4. Speed is then measured on the console: the emulator does not imitate all of its costs.
 
-## Próximos pasos
+## Next steps
 
-1. Llegar a 30 FPS constantes en la consola y reducir los tirones.
-2. Seguir con la historia: escenas y rivales de la Lista Negra.
-3. Estabilidad en sesiones largas.
-4. Sonido y voces.
-5. Reflejos, lluvia y retrovisor.
+1. A steady 30 FPS on the console, with smaller hitches.
+2. More of the story: cutscenes and Blacklist rivals.
+3. Stability in long sessions.
+4. Sound and voices.
+5. Reflections, rain and mirror.
 
-## Compatibilidad prevista
+## Planned compatibility
 
-- **PSP-2000 y PSP-3000** (64 MB de memoria), con firmware modificado. Probado solo en una PSP-2000.
-- **PSP-1000:** no prevista. Tiene 32 MB y el juego necesita más.
+- **PSP-2000 and PSP-3000** (64 MB of memory), with custom firmware. Tested only on a PSP-2000.
+- **PSP-1000:** not planned. It has 32 MB and the game needs more.
 
-## Qué hará falta
+## What you will need
 
-- Tu propia copia original del juego para PlayStation 2. El desarrollo usa la versión NTSC de EE. UU. (`SLUS-21267`, v2.00). Las demás, incluida la PAL, están sin comprobar.
-- Este repositorio no incluye la ISO, el ejecutable ni archivos extraídos del juego.
+- Your own original copy of the game for PlayStation 2. Development uses the US NTSC version (`SLUS-21267`, v2.00). The others, PAL included, have not been checked.
+- This repository does not include the ISO, the executable or any file extracted from the game.
 
-## Créditos
+## Credits
 
-- [dbalatoni13/nfsmw](https://github.com/dbalatoni13/nfsmw): descompilación en la que se apoya el proyecto.
-- [pablonolascoo/nfs-mw-2005-ps2-port](https://github.com/pablonolascoo/nfs-mw-2005-ps2-port): referencia de formatos de datos (licencia MIT).
-- [PSPDEV](https://github.com/pspdev/pspdev), [PSPLINK](https://github.com/pspdev/psplinkusb) y [PPSSPP](https://www.ppsspp.org/).
+- [dbalatoni13/nfsmw](https://github.com/dbalatoni13/nfsmw): the decompilation this project builds on. Its authors have no part in this port.
+- [pablonolascoo/nfs-mw-2005-ps2-port](https://github.com/pablonolascoo/nfs-mw-2005-ps2-port): reference for data formats (MIT licence).
+- [PSPDEV](https://github.com/pspdev/pspdev), [PSPLINK](https://github.com/pspdev/psplinkusb) and [PPSSPP](https://www.ppsspp.org/).
 
-## Aviso
+## Notice
 
-Proyecto de aficionados sin relación con Electronic Arts. Need for Speed y sus contenidos pertenecen a sus propietarios.
+A fan project, not related to Electronic Arts. Need for Speed and its contents belong to their owners.
