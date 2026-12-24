@@ -2,8 +2,8 @@
 
 ![Estado](https://img.shields.io/badge/estado-en%20desarrollo-orange)
 ![Consola](https://img.shields.io/badge/consola-PSP--2000%20%7C%20PSP--3000-blue)
-![Carrera jugable](https://img.shields.io/badge/carrera%20jugable-~70%25%20(estimado)-yellow)
-![Juego completo](https://img.shields.io/badge/juego%20completo-~30%25%20(estimado)-red)
+![Carrera jugable](https://img.shields.io/badge/carrera%20jugable-~80%25%20(estimado)-yellow)
+![Juego completo](https://img.shields.io/badge/juego%20completo-~40%25%20(estimado)-red)
 
 Port no oficial de la versión de PlayStation 2 a PSP. El objetivo es el mismo juego funcionando en la consola, no un motor nuevo.
 
@@ -13,19 +13,21 @@ Port no oficial de la versión de PlayStation 2 a PSP. El objetivo es el mismo j
 
 *Conducción libre en Rosewood. Todas las capturas son del emulador PPSSPP: todavía no se ha probado en una PSP real.*
 
-## Avance (23 de diciembre de 2026)
+## Avance (24 de diciembre de 2026)
 
 **Medido**
 
 | Dato | Valor |
 |---|---|
-| Funciones que el programa pide y faltan por escribir | 388 |
-| Datos que faltan por rellenar | 133 |
+| Funciones que el programa pide y faltan por escribir | 269 |
+| Datos que faltan por rellenar | 119 |
 | Prólogo de la historia, hasta el concesionario | Completado en pruebas automáticas, sin accesos inválidos a memoria |
+
+Las funciones que faltan son sobre todo de sonido, voces, vídeos y escenas.
 
 Las pruebas automáticas usan ayudas (conducción automática y saltos entre puntos de control). Falta jugar el prólogo entero a mano.
 
-**Estimado:** una carrera jugable en el emulador, 70 %; el juego entero en PSP, 30 %.
+**Estimado:** una carrera jugable en el emulador, 80 %; el juego entero en PSP, 40 %.
 
 ## Estado por partes
 
@@ -38,13 +40,16 @@ Las pruebas automáticas usan ayudas (conducción automática y saltos entre pun
 | Cámara de carrera | Funciona, con fallos por corregir |
 | Marcador y minimapa | Funciona, sin imagen en el retrovisor |
 | Rivales | Funciona, en pruebas |
-| Policía | Aparece en la ciudad; persecuciones sin probar |
+| Policía | Persecuciones, arresto y multa funcionan, en pruebas |
 | Guiones de la historia | Funciona el prólogo |
 | Compra del primer coche | Funciona |
-| Conducción libre | Se ha probado un tramo corto |
+| Tienda de mejoras | Funciona la compra de piezas de motor; el resto, en pruebas |
+| Objetos rompibles, chispas y humo | Funciona, en pruebas |
+| Nitro y cámara lenta | Funciona |
+| Conducción libre | Funciona, con tráfico |
 | Escenas de vídeo | Pendiente |
 | Sonido | Pendiente |
-| Partidas guardadas | Pendiente |
+| Partidas guardadas | Funciona con el sistema de guardado de la PSP |
 | Luces, reflejos y lluvia | Pendiente |
 | Rendimiento en una PSP real | Pendiente de medir |
 
@@ -56,11 +61,11 @@ Las pruebas automáticas usan ayudas (conducción automática y saltos entre pun
 
 ## Próximos pasos
 
-1. Terminar la primera parte de la historia y repetir las pruebas de pausa, reinicio y ciudad libre.
-2. Medir el coste de cada fotograma y reducir las llamadas de dibujo.
+1. Seguir con la historia después del prólogo: carreras y rivales de la Lista Negra.
+2. Reducir más las llamadas de dibujo.
 3. Primera prueba en una PSP real.
 4. Estabilidad en sesiones largas.
-5. Partidas guardadas, escenas y sonido.
+5. Escenas y sonido.
 6. Luces, reflejos y efectos.
 
 ## Compatibilidad prevista
