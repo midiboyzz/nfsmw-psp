@@ -23,15 +23,14 @@ The PlayStation 2 version of *Need for Speed: Most Wanted*, running on a PSP: th
 |---|---|
 | Full game, with sound and cutscenes | ~60 % |
 | Functions already in the program | 16,100 |
-| Functions and data still to be written | 151 |
+| Functions and data still to be written | 121 |
 
 Pending, by topic:
 
 | Topic | Pending |
 |---|---|
-| Game | 105 |
-| Cutscenes and animation | 25 |
-| Videos | 19 |
+| Game | 97 |
+| Cutscenes and animation | 22 |
 | Sound and voices | 2 |
 
 Some of the functions already written are still being tested.
@@ -42,11 +41,12 @@ There is nothing to download yet: these are the versions of the work in progress
 
 | Version | Date | What changes |
 |---|---|---|
-| **0.1.2** | 25 December 2026 | Colour correction: the yellow tone and the contrast of the original game |
+| **0.1.3** | 25 December 2026 | Story videos and cutscenes play one after the other, with sound |
+| 0.1.2 | 25 December 2026 | Colour correction: the yellow tone and the contrast of the original game |
 | 0.1.1 | 25 December 2026 | Sound, music and voices; rain and fog; buildings no longer disappear |
 | 0.1.0 | 24 December 2026 | First version tested on a real PSP: menu, city, races and police, without sound |
 
-Versions 0.1.1 and 0.1.2 have only been tested in the PPSSPP emulator.
+Versions 0.1.1 to 0.1.3 have only been tested in the PPSSPP emulator.
 
 ## Performance on a real PSP-2000
 
@@ -79,7 +79,7 @@ The processor is the limit, and the current work is there. The figures come from
 | Story cutscenes | 🟡 One checked, with its sound; the others are still to do |
 | Performance | 🟡 Being optimised |
 | Sound: engines, effects, music and voices | 🟡 Works in the emulator; still to be measured on the console |
-| Videos | 🔴 To do |
+| Story videos | 🟡 Play in the emulator, with sound |
 | Rain and fog | 🟡 Work in the emulator |
 | Reflections | 🔴 To do |
 
@@ -153,15 +153,14 @@ A fan project, not related to Electronic Arts. Need for Speed and its contents b
 |---|---|
 | Juego completo, con sonido y escenas | ~60 % |
 | Funciones ya en el programa | 16 100 |
-| Funciones y datos por escribir | 151 |
+| Funciones y datos por escribir | 121 |
 
 Pendientes, por tema:
 
 | Tema | Pendientes |
 |---|---|
-| Juego | 105 |
-| Escenas y animación | 25 |
-| Vídeos | 19 |
+| Juego | 97 |
+| Escenas y animación | 22 |
 | Sonido y voces | 2 |
 
 Parte de las funciones escritas todavía está en pruebas.
@@ -172,11 +171,12 @@ Todavía no hay descarga: son las versiones del trabajo en curso.
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
-| **0.1.2** | 25 de diciembre de 2026 | Corrección de color: el tono amarillo y el contraste del juego original |
+| **0.1.3** | 25 de diciembre de 2026 | Los vídeos de la historia se ven con sonido, seguidos de sus escenas |
+| 0.1.2 | 25 de diciembre de 2026 | Corrección de color: el tono amarillo y el contraste del juego original |
 | 0.1.1 | 25 de diciembre de 2026 | Sonido, música y voces; lluvia y niebla; los edificios ya no desaparecen |
 | 0.1.0 | 24 de diciembre de 2026 | Primera versión probada en una PSP real: menú, ciudad, carreras y policía, sin sonido |
 
-Las versiones 0.1.1 y 0.1.2 solo se han probado en el emulador PPSSPP.
+Las versiones 0.1.1 a 0.1.3 solo se han probado en el emulador PPSSPP.
 
 ## Rendimiento en una PSP-2000 real
 
@@ -209,7 +209,7 @@ El límite es el procesador, y ahí se centra el trabajo actual. Los datos se ob
 | Escenas de la historia | 🟡 Una comprobada, con su sonido; faltan las demás |
 | Rendimiento | 🟡 En optimización |
 | Sonido: motores, efectos, música y voces | 🟡 Funciona en el emulador; falta medirlo en la consola |
-| Vídeos | 🔴 Pendiente |
+| Vídeos de la historia | 🟡 Se ven en el emulador, con sonido |
 | Lluvia y niebla | 🟡 Funcionan en el emulador |
 | Reflejos | 🔴 Pendiente |
 
