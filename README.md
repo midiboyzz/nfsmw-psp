@@ -28,12 +28,16 @@ About 60 % of the full game.
 
 ## Changelog
 
-| Version | What's new |
+There is nothing to download yet: these are the versions of the work in progress.
+
+| Version | What changes |
 |---|---|
-| **0.1.4** (in progress) | Mirror, reflections, shop fixes |
-| 0.1.3 | Story videos |
-| 0.1.2 | Original yellow filter |
-| 0.1.1 | Rain, fog and cutscenes |
+| **0.1.4** (in progress) | Rear-view mirror; reflections on cars and wet road; shop fixes |
+| 0.1.3 | Story videos and cutscenes play one after the other, with sound |
+| 0.1.2 | Colour correction: the yellow tone and the contrast of the original game |
+| 0.1.1 | Rain and fog; cutscenes with animated characters; phone calls |
+
+After 0.1, tested only in the PPSSPP emulator.
 
 [Full changelog](CHANGELOG.md)
 
@@ -117,12 +121,16 @@ Alrededor del 60 % del juego completo.
 
 ## Novedades
 
-| Versión | Qué hay de nuevo |
+Todavía no hay descarga: son las versiones del trabajo en curso.
+
+| Versión | Qué cambia |
 |---|---|
-| **0.1.4** (en curso) | Retrovisor, reflejos, arreglos en la tienda |
-| 0.1.3 | Vídeos de la historia |
-| 0.1.2 | Filtro amarillo original |
-| 0.1.1 | Lluvia, niebla y escenas |
+| **0.1.4** (en curso) | Retrovisor; reflejos en coches y asfalto mojado; arreglos en la tienda |
+| 0.1.3 | Los vídeos de la historia se ven con sonido, seguidos de sus escenas |
+| 0.1.2 | Corrección de color: el tono amarillo y el contraste del juego original |
+| 0.1.1 | Lluvia y niebla; escenas con personajes animados; llamadas de teléfono |
+
+Después de la 0.1, probado solo en el emulador PPSSPP.
 
 [Lista completa](CHANGELOG.md)
 
