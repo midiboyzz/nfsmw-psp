@@ -15,6 +15,7 @@ There is nothing to download yet: these are the versions of the work in progress
 - Rear-view mirror with picture, reflections on the cars, and of the lights on the wet road.
 - Money: purchases, fines and race prizes checked, also after saving and loading. Fixed: the shop discounted the old part twice.
 - Fixed: the game stopped at a loading screen after about 27 minutes of story (the long check is still running).
+- Shop: spoilers, hoods, body kits, rims and numbers now show on the car when chosen.
 
 ### 0.1.3
 - Story videos, with sound, followed by their cutscenes and races.
@@ -48,6 +49,7 @@ Todavía no hay descarga: son las versiones del trabajo en curso. Todo lo poster
 - Corregido: el juego se quedaba en una pantalla de carga tras unos 27 minutos de historia (la prueba larga sigue en marcha).
 - Corregido: el aviso para retar a un rival salía al revés.
 - Pantalla de salto de días del prólogo y desenfoque al usar el nitro.
+- Tienda: alerones, capós, kits, llantas y números ya se ven en el coche al elegirlos.
 
 ### 0.1.3
 - Vídeos de la historia, con sonido, seguidos de sus escenas y carreras.

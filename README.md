@@ -13,7 +13,7 @@ The PlayStation 2 version of *Need for Speed: Most Wanted*, running on a PSP: th
 
 > **In development.** There is no download, and this repository has no code yet: it only shows the progress.
 
-![Race against Sonny, in the PPSSPP emulator](capturas/gif-carrera.gif)
+![Race against Razor, in the PPSSPP emulator](capturas/gif-carrera.gif)
 
 *This is a GIF recorded in the emulator: it does not show the real performance of the port on a PSP.*
 
@@ -82,7 +82,7 @@ The processor is the limit, and the current work is there. The figures come from
 | Collisions, breakable objects, sparks and smoke | 🟡 In testing |
 | Car lighting | 🟡 Works; still to be compared with the original |
 | Cameras and HUD | 🟡 Work in the emulator, with the rear-view mirror |
-| Story cutscenes | 🟡 One checked, with its sound; the others are still to do |
+| Story cutscenes | 🟡 In testing: most of them already play to the end |
 | Performance | 🟡 Being optimised |
 | Sound: engines, effects, music and voices | 🟡 Works in the emulator; still to be measured on the console |
 | Story videos | 🟡 Play in the emulator, with sound |
@@ -150,7 +150,7 @@ A fan project, not related to Electronic Arts. Need for Speed and its contents b
 
 > **En desarrollo.** No hay descarga y este repositorio todavía no contiene código: solo muestra el avance.
 
-![Carrera contra Sonny, en el emulador PPSSPP](capturas/gif-carrera.gif)
+![Carrera contra Razor, en el emulador PPSSPP](capturas/gif-carrera.gif)
 
 *Esto es un GIF grabado en el emulador: no muestra el rendimiento real del port en una PSP.*
 
@@ -219,7 +219,7 @@ El límite es el procesador, y ahí se centra el trabajo actual. Los datos se ob
 | Choques, objetos rompibles, chispas y humo | 🟡 En pruebas |
 | Luz de los coches | 🟡 Funciona; falta compararla con el original |
 | Cámaras y marcador | 🟡 Funcionan en el emulador, con el retrovisor |
-| Escenas de la historia | 🟡 Una comprobada, con su sonido; faltan las demás |
+| Escenas de la historia | 🟡 En pruebas: la mayoría ya se reproduce hasta el final |
 | Rendimiento | 🟡 En optimización |
 | Sonido: motores, efectos, música y voces | 🟡 Funciona en el emulador; falta medirlo en la consola |
 | Vídeos de la historia | 🟡 Se ven en el emulador, con sonido |
