@@ -81,13 +81,14 @@ The processor is the limit, and the current work is there. The figures come from
 | Upgrade shop | 🟡 In testing |
 | Collisions, breakable objects, sparks and smoke | 🟡 In testing |
 | Car lighting | 🟡 Works; still to be compared with the original |
-| Cameras and HUD | 🟡 Work; the mirror has no picture |
+| Cameras and HUD | 🟡 Work in the emulator, with the rear-view mirror |
 | Story cutscenes | 🟡 One checked, with its sound; the others are still to do |
 | Performance | 🟡 Being optimised |
 | Sound: engines, effects, music and voices | 🟡 Works in the emulator; still to be measured on the console |
 | Story videos | 🟡 Play in the emulator, with sound |
 | Rain and fog | 🟡 Work in the emulator |
-| Reflections | 🔴 To do |
+| Reflections | 🟡 On cars, in the emulator; wet road still to do |
+| Money: purchases, fines and race prizes | 🟡 Checked in the emulator |
 
 ## Pictures
 
@@ -217,13 +218,14 @@ El límite es el procesador, y ahí se centra el trabajo actual. Los datos se ob
 | Tienda de mejoras | 🟡 En pruebas |
 | Choques, objetos rompibles, chispas y humo | 🟡 En pruebas |
 | Luz de los coches | 🟡 Funciona; falta compararla con el original |
-| Cámaras y marcador | 🟡 Funcionan; retrovisor sin imagen |
+| Cámaras y marcador | 🟡 Funcionan en el emulador, con el retrovisor |
 | Escenas de la historia | 🟡 Una comprobada, con su sonido; faltan las demás |
 | Rendimiento | 🟡 En optimización |
 | Sonido: motores, efectos, música y voces | 🟡 Funciona en el emulador; falta medirlo en la consola |
 | Vídeos de la historia | 🟡 Se ven en el emulador, con sonido |
 | Lluvia y niebla | 🟡 Funcionan en el emulador |
-| Reflejos | 🔴 Pendiente |
+| Reflejos | 🟡 En los coches, en el emulador; falta el asfalto mojado |
+| Dinero: compras, multas y premios de carrera | 🟡 Comprobado en el emulador |
 
 ## Capturas
 
