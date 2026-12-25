@@ -15,6 +15,8 @@ The PlayStation 2 version of *Need for Speed: Most Wanted*, running on a PSP: th
 
 ![Race against Sonny, in the PPSSPP emulator](capturas/gif-carrera.gif)
 
+*This is a GIF recorded in the emulator: it does not show the real performance of the port on a PSP.*
+
 *The pictures come from the PPSSPP emulator, at the resolution of the PSP (480x272).*
 
 ## Current status
@@ -144,6 +146,8 @@ A fan project, not related to Electronic Arts. Need for Speed and its contents b
 > **En desarrollo.** No hay descarga y este repositorio todavía no contiene código: solo muestra el avance.
 
 ![Carrera contra Sonny, en el emulador PPSSPP](capturas/gif-carrera.gif)
+
+*Esto es un GIF grabado en el emulador: no muestra el rendimiento real del port en una PSP.*
 
 *Las capturas son del emulador PPSSPP, a la resolución de la PSP (480x272).*
 
