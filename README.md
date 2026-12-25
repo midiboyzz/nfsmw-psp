@@ -43,18 +43,18 @@ Some of the functions already written are still being tested.
 
 There is nothing to download yet: these are the versions of the work in progress.
 
-| Version | Date | What changes |
-|---|---|---|
-| **0.1.3** | 25 December 2026 | Story videos and cutscenes play one after the other, with sound |
-| 0.1.2 | 25 December 2026 | Colour correction: the yellow tone and the contrast of the original game |
-| 0.1.1 | 25 December 2026 | Rain and fog; cutscenes with animated characters; phone calls |
-| 0.1 | 25 December 2026 | First published version: menu, city, races, police, sound, music and voices |
+| Version | What changes |
+|---|---|
+| **0.1.3** | Story videos and cutscenes play one after the other, with sound |
+| 0.1.2 | Colour correction: the yellow tone and the contrast of the original game |
+| 0.1.1 | Rain and fog; cutscenes with animated characters; phone calls |
+| 0.1 | First published version: menu, city, races, police, sound, music and voices |
 
 Versions 0.1.1 to 0.1.3 have only been tested in the PPSSPP emulator.
 
 ## Performance on a real PSP-2000
 
-| | 24 December 2026 | 25 December 2026 |
+| | First measurement | Latest measurement |
 |---|---|---|
 | Average FPS in the city | 21 | **42** |
 | Worst stretch | 18 | 31 |
@@ -177,18 +177,18 @@ Parte de las funciones escritas todavía está en pruebas.
 
 Todavía no hay descarga: son las versiones del trabajo en curso.
 
-| Versión | Fecha | Qué cambia |
-|---|---|---|
-| **0.1.3** | 25 de diciembre de 2026 | Los vídeos de la historia se ven con sonido, seguidos de sus escenas |
-| 0.1.2 | 25 de diciembre de 2026 | Corrección de color: el tono amarillo y el contraste del juego original |
-| 0.1.1 | 25 de diciembre de 2026 | Lluvia y niebla; escenas con personajes animados; llamadas de teléfono |
-| 0.1 | 25 de diciembre de 2026 | Primera versión publicada: menú, ciudad, carreras, policía, sonido, música y voces |
+| Versión | Qué cambia |
+|---|---|
+| **0.1.3** | Los vídeos de la historia se ven con sonido, seguidos de sus escenas |
+| 0.1.2 | Corrección de color: el tono amarillo y el contraste del juego original |
+| 0.1.1 | Lluvia y niebla; escenas con personajes animados; llamadas de teléfono |
+| 0.1 | Primera versión publicada: menú, ciudad, carreras, policía, sonido, música y voces |
 
 Las versiones 0.1.1 a 0.1.3 solo se han probado en el emulador PPSSPP.
 
 ## Rendimiento en una PSP-2000 real
 
-| | 24 de diciembre de 2026 | 25 de diciembre de 2026 |
+| | Primera medida | Última medida |
 |---|---|---|
 | FPS de media en la ciudad | 21 | **42** |
 | Peor tramo | 18 | 31 |
