@@ -37,7 +37,9 @@ Pending, by topic:
 
 Some of the functions already written are still being tested.
 
-## Versions
+## Changelog
+
+**[Full changelog](CHANGELOG.md)**, with everything new in each version.
 
 There is nothing to download yet: these are the versions of the work in progress.
 
@@ -45,8 +47,8 @@ There is nothing to download yet: these are the versions of the work in progress
 |---|---|---|
 | **0.1.3** | 25 December 2026 | Story videos and cutscenes play one after the other, with sound |
 | 0.1.2 | 25 December 2026 | Colour correction: the yellow tone and the contrast of the original game |
-| 0.1.1 | 25 December 2026 | Sound, music and voices; rain and fog; buildings no longer disappear |
-| 0.1.0 | 24 December 2026 | First version tested on a real PSP: menu, city, races and police, without sound |
+| 0.1.1 | 25 December 2026 | Rain and fog; cutscenes with animated characters; phone calls |
+| 0.1 | 25 December 2026 | First published version: menu, city, races, police, sound, music and voices |
 
 Versions 0.1.1 to 0.1.3 have only been tested in the PPSSPP emulator.
 
@@ -169,7 +171,9 @@ Pendientes, por tema:
 
 Parte de las funciones escritas todavía está en pruebas.
 
-## Versiones
+## Changelog (novedades)
+
+**[Lista completa de cambios](CHANGELOG.md)**, con todo lo nuevo de cada versión.
 
 Todavía no hay descarga: son las versiones del trabajo en curso.
 
@@ -177,8 +181,8 @@ Todavía no hay descarga: son las versiones del trabajo en curso.
 |---|---|---|
 | **0.1.3** | 25 de diciembre de 2026 | Los vídeos de la historia se ven con sonido, seguidos de sus escenas |
 | 0.1.2 | 25 de diciembre de 2026 | Corrección de color: el tono amarillo y el contraste del juego original |
-| 0.1.1 | 25 de diciembre de 2026 | Sonido, música y voces; lluvia y niebla; los edificios ya no desaparecen |
-| 0.1.0 | 24 de diciembre de 2026 | Primera versión probada en una PSP real: menú, ciudad, carreras y policía, sin sonido |
+| 0.1.1 | 25 de diciembre de 2026 | Lluvia y niebla; escenas con personajes animados; llamadas de teléfono |
+| 0.1 | 25 de diciembre de 2026 | Primera versión publicada: menú, ciudad, carreras, policía, sonido, música y voces |
 
 Las versiones 0.1.1 a 0.1.3 solo se han probado en el emulador PPSSPP.
 
