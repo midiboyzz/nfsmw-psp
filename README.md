@@ -87,8 +87,8 @@ The processor is the limit, and the current work is there. The figures come from
 | Sound: engines, effects, music and voices | 🟡 Works in the emulator; still to be measured on the console |
 | Story videos | 🟡 Play in the emulator, with sound |
 | Rain and fog | 🟡 Work in the emulator |
-| Reflections | 🟡 On cars, in the emulator; wet road still to do |
-| Money: purchases, fines and race prizes | 🟡 Checked in the emulator |
+| Reflections | 🟡 On cars, and of the lights on the wet road, in the emulator; sky and buildings on the wet road still to do |
+| Money: purchases, fines and race prizes | 🟡 Checked in the emulator, also after saving and loading |
 
 ## Pictures
 
@@ -224,8 +224,8 @@ El límite es el procesador, y ahí se centra el trabajo actual. Los datos se ob
 | Sonido: motores, efectos, música y voces | 🟡 Funciona en el emulador; falta medirlo en la consola |
 | Vídeos de la historia | 🟡 Se ven en el emulador, con sonido |
 | Lluvia y niebla | 🟡 Funcionan en el emulador |
-| Reflejos | 🟡 En los coches, en el emulador; falta el asfalto mojado |
-| Dinero: compras, multas y premios de carrera | 🟡 Comprobado en el emulador |
+| Reflejos | 🟡 En los coches, y de las luces en el asfalto mojado, en el emulador; faltan el cielo y los edificios en el asfalto |
+| Dinero: compras, multas y premios de carrera | 🟡 Comprobado en el emulador, también tras guardar y cargar |
 
 ## Capturas
 

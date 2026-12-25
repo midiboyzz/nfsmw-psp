@@ -12,8 +12,8 @@ There is nothing to download yet: these are the versions of the work in progress
 - Fixed: the notice to challenge a rival was shown the wrong way round.
 - "Days later" screen of the prologue, and blur when nitrous is used.
 - Short scenes when a police trap falls.
-- Rear-view mirror with picture, and reflections on the cars.
-- Money: purchases, fines and race prizes checked. Fixed: the shop discounted the old part twice.
+- Rear-view mirror with picture, reflections on the cars, and of the lights on the wet road.
+- Money: purchases, fines and race prizes checked, also after saving and loading. Fixed: the shop discounted the old part twice.
 - Fixed: the game stopped at a loading screen after about 27 minutes of story (the long check is still running).
 
 ### 0.1.3
@@ -43,8 +43,8 @@ Todavía no hay descarga: son las versiones del trabajo en curso. Todo lo poster
 - La última persecución del juego empieza y se puede jugar; su final está en pruebas.
 - Lo que pide cada rival de la Lista Negra (carreras, hitos y recompensa) se está probando sin atajos.
 - Escenas cortas al derribar una trampa para la policía.
-- Retrovisor con imagen y reflejos en los coches.
-- Dinero: compras, multas y premios de carrera comprobados. Corregido: la tienda descontaba dos veces la pieza vieja.
+- Retrovisor con imagen, y reflejos en los coches y de las luces en el asfalto mojado.
+- Dinero: compras, multas y premios de carrera comprobados, también tras guardar y cargar. Corregido: la tienda descontaba dos veces la pieza vieja.
 - Corregido: el juego se quedaba en una pantalla de carga tras unos 27 minutos de historia (la prueba larga sigue en marcha).
 - Corregido: el aviso para retar a un rival salía al revés.
 - Pantalla de salto de días del prólogo y desenfoque al usar el nitro.
