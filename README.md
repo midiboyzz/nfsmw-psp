@@ -13,7 +13,7 @@ The PlayStation 2 version of *Need for Speed: Most Wanted*, running on a PSP: th
 
 > **In development.** There is no download, and this repository has no code yet: it only shows the progress.
 
-![Race against Razor](capturas/54-luz-coche-carrera.png)
+![Race against Sonny, in the PPSSPP emulator](capturas/gif-carrera.gif)
 
 *The pictures come from the PPSSPP emulator, at the resolution of the PSP (480x272).*
 
@@ -91,10 +91,10 @@ The processor is the limit, and the current work is there. The figures come from
 
 | | |
 |---|---|
-| ![Start of a race](capturas/17-hud-en-carrera.png) | ![Free roam](capturas/25-ciudad-libre.png) |
-| Start of a race | Free roam in Rosewood |
-| ![Police](capturas/20-policia.png) | ![Pursuit](capturas/49-patrulla-volcada-con-piezas-colgando.png) |
-| Police in the city | Pursuit, with a police car on its side |
+| ![Start of a race](capturas/gif-escena.gif) | ![Free roam](capturas/25-ciudad-libre.png) |
+| Scene before a race | Free roam in Rosewood |
+| ![Police](capturas/gif-persecucion.gif) | ![Pursuit](capturas/49-patrulla-volcada-con-piezas-colgando.png) |
+| Escaping from the police | Pursuit, with a police car on its side |
 | ![Car dealer](capturas/35-concesionario.png) | ![Shop](capturas/50-tienda-kit-de-carroceria.png) |
 | Buying the first car | Body kits in the shop |
 
@@ -143,7 +143,7 @@ A fan project, not related to Electronic Arts. Need for Speed and its contents b
 
 > **En desarrollo.** No hay descarga y este repositorio todavía no contiene código: solo muestra el avance.
 
-![Carrera contra Razor](capturas/54-luz-coche-carrera.png)
+![Carrera contra Sonny, en el emulador PPSSPP](capturas/gif-carrera.gif)
 
 *Las capturas son del emulador PPSSPP, a la resolución de la PSP (480x272).*
 
@@ -221,10 +221,10 @@ El límite es el procesador, y ahí se centra el trabajo actual. Los datos se ob
 
 | | |
 |---|---|
-| ![Salida de una carrera](capturas/17-hud-en-carrera.png) | ![Conducción libre](capturas/25-ciudad-libre.png) |
-| Salida de una carrera | Conducción libre en Rosewood |
-| ![Policía](capturas/20-policia.png) | ![Persecución](capturas/49-patrulla-volcada-con-piezas-colgando.png) |
-| Policía en la ciudad | Persecución, con una patrulla volcada |
+| ![Salida de una carrera](capturas/gif-escena.gif) | ![Conducción libre](capturas/25-ciudad-libre.png) |
+| Escena antes de una carrera | Conducción libre en Rosewood |
+| ![Policía](capturas/gif-persecucion.gif) | ![Persecución](capturas/49-patrulla-volcada-con-piezas-colgando.png) |
+| Huyendo de la policía | Persecución, con una patrulla volcada |
 | ![Concesionario](capturas/35-concesionario.png) | ![Tienda](capturas/50-tienda-kit-de-carroceria.png) |
 | Compra del primer coche | Kits de carrocería en la tienda |
 
