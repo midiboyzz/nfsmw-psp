@@ -19,82 +19,35 @@ The PlayStation 2 version of *Need for Speed: Most Wanted*, running on a PSP: th
 
 *The pictures come from the PPSSPP emulator, at the resolution of the PSP (480x272).*
 
-## Current status
+## Status
 
-| | |
-|---|---|
-| Full game, with sound and cutscenes | ~60 % |
-| Functions already in the program | 16,100 |
-| Functions and data still to be written | 121 |
+About 60 % of the full game.
 
-Pending, by topic:
-
-| Topic | Pending |
-|---|---|
-| Game | 97 |
-| Cutscenes and animation | 22 |
-| Sound and voices | 2 |
-
-Some of the functions already written are still being tested.
+- **Works:** menu, garage, free roam with traffic, nitrous, Speedbreaker, first car purchase and saving.
+- **In testing:** story, rivals, police, shop, cutscenes, videos, sound, rain and reflections.
 
 ## Changelog
 
-**[Full changelog](CHANGELOG.md)**, with everything new in each version.
-
-There is nothing to download yet: these are the versions of the work in progress.
-
-| Version | What changes |
+| Version | What's new |
 |---|---|
-| **0.1.3** | Story videos and cutscenes play one after the other, with sound |
-| 0.1.2 | Colour correction: the yellow tone and the contrast of the original game |
-| 0.1.1 | Rain and fog; cutscenes with animated characters; phone calls |
-| 0.1 | First published version: menu, city, races, police, sound, music and voices |
+| **0.1.4** (in progress) | Mirror, reflections, shop fixes |
+| 0.1.3 | Story videos |
+| 0.1.2 | Original yellow filter |
+| 0.1.1 | Rain, fog and cutscenes |
 
-Versions 0.1.1 to 0.1.3 have only been tested in the PPSSPP emulator.
+[Full changelog](CHANGELOG.md)
 
 ## Performance on a real PSP-2000
 
-| | First measurement | Latest measurement |
-|---|---|---|
-| Average FPS in the city | 21 | **42** |
-| Worst stretch | 18 | 31 |
+**42 FPS** on average in the city, 31 in the worst stretch. Build without sound; the one with sound is still to be measured.
 
-**No overclocking.** Tested on ARK-4 with the CPU clock set to Auto, which lets the game ask for 333 MHz, the highest standard speed of the PSP. The first measurement was taken with a firmware setting that kept the console at 222 MHz, so a large part of the improvement comes from that change and not only from optimisation.
-
-Both measurements are from builds without sound. The build with sound, music and voices has not been measured on the console yet.
-
-The processor is the limit, and the current work is there. The figures come from the PSP itself, through the logs that the game writes and PSPLINK.
-
-## Status by part
-
-| Part | Status |
-|---|---|
-| Boot, title screen and main menu | ✅ Works |
-| 3D garage | ✅ Works |
-| Free roam, with traffic | ✅ Works |
-| Nitrous and Speedbreaker | ✅ Works |
-| Buying the first car | ✅ Works |
-| Saving with the PSP system | ✅ Works |
-| Story prologue | 🟡 Completed in automatic tests; not yet played through by hand |
-| Rivals and Blacklist | 🟡 In testing |
-| Pursuits, arrest and fine | 🟡 In testing |
-| Upgrade shop | 🟡 In testing |
-| Collisions, breakable objects, sparks and smoke | 🟡 In testing |
-| Car lighting | 🟡 Works; still to be compared with the original |
-| Cameras and HUD | 🟡 Work in the emulator, with the rear-view mirror |
-| Story cutscenes | 🟡 In testing: most of them already play to the end |
-| Performance | 🟡 Being optimised |
-| Sound: engines, effects, music and voices | 🟡 Works in the emulator; still to be measured on the console |
-| Story videos | 🟡 Play in the emulator, with sound |
-| Rain and fog | 🟡 Work in the emulator |
-| Reflections | 🟡 On cars, and of the lights on the wet road, in the emulator; sky and buildings on the wet road still to do |
-| Money: purchases, fines and race prizes | 🟡 Checked in the emulator, also after saving and loading |
+No overclocking: ARK-4 with the CPU clock on Auto (333 MHz).
 
 ## Pictures
 
 ![New: colour of the original game](capturas/66-tono-de-color.png)
 
-*New: the yellow tone of the original game, computed with its own values. Tested in the PPSSPP emulator.*
+*New: original yellow filter (emulator).*
 
 | | |
 |---|---|
@@ -115,7 +68,6 @@ The processor is the limit, and the current work is there. The figures come from
 2. Fixing small visual glitches.
 3. More of the story.
 4. Stability in long sessions.
-5. Reflections and mirror.
 
 ## Planned compatibility
 
@@ -156,82 +108,35 @@ A fan project, not related to Electronic Arts. Need for Speed and its contents b
 
 *Las capturas son del emulador PPSSPP, a la resolución de la PSP (480x272).*
 
-## Estado actual
+## Estado
 
-| | |
+Alrededor del 60 % del juego completo.
+
+- **Funciona:** menú, garaje, ciudad libre con tráfico, nitro, cámara lenta, compra del primer coche y guardado.
+- **En pruebas:** historia, rivales, policía, tienda, escenas, vídeos, sonido, lluvia y reflejos.
+
+## Novedades
+
+| Versión | Qué hay de nuevo |
 |---|---|
-| Juego completo, con sonido y escenas | ~60 % |
-| Funciones ya en el programa | 16 100 |
-| Funciones y datos por escribir | 121 |
+| **0.1.4** (en curso) | Retrovisor, reflejos, arreglos en la tienda |
+| 0.1.3 | Vídeos de la historia |
+| 0.1.2 | Filtro amarillo original |
+| 0.1.1 | Lluvia, niebla y escenas |
 
-Pendientes, por tema:
-
-| Tema | Pendientes |
-|---|---|
-| Juego | 97 |
-| Escenas y animación | 22 |
-| Sonido y voces | 2 |
-
-Parte de las funciones escritas todavía está en pruebas.
-
-## Changelog (novedades)
-
-**[Lista completa de cambios](CHANGELOG.md)**, con todo lo nuevo de cada versión.
-
-Todavía no hay descarga: son las versiones del trabajo en curso.
-
-| Versión | Qué cambia |
-|---|---|
-| **0.1.3** | Los vídeos de la historia se ven con sonido, seguidos de sus escenas |
-| 0.1.2 | Corrección de color: el tono amarillo y el contraste del juego original |
-| 0.1.1 | Lluvia y niebla; escenas con personajes animados; llamadas de teléfono |
-| 0.1 | Primera versión publicada: menú, ciudad, carreras, policía, sonido, música y voces |
-
-Las versiones 0.1.1 a 0.1.3 solo se han probado en el emulador PPSSPP.
+[Lista completa](CHANGELOG.md)
 
 ## Rendimiento en una PSP-2000 real
 
-| | Primera medida | Última medida |
-|---|---|---|
-| FPS de media en la ciudad | 21 | **42** |
-| Peor tramo | 18 | 31 |
+**42 FPS** de media en la ciudad, 31 en el peor tramo. Versión sin sonido; la que lleva sonido está por medir.
 
-**Sin overclock.** Se prueba en ARK-4 con el reloj del procesador en Auto, que deja al juego pedir 333 MHz, la velocidad estándar más alta de la PSP. La primera medida se hizo con un ajuste del firmware que dejaba la consola a 222 MHz, así que gran parte de la mejora viene de ese cambio y no solo de optimizar.
-
-Las dos medidas son de versiones sin sonido. La versión con sonido, música y voces está pendiente de medir en la consola.
-
-El límite es el procesador, y ahí se centra el trabajo actual. Los datos se obtienen en la propia PSP, con los registros que genera el juego y con PSPLINK.
-
-## Estado por partes
-
-| Parte | Estado |
-|---|---|
-| Arranque, título y menú principal | ✅ Funciona |
-| Garaje 3D | ✅ Funciona |
-| Conducción libre, con tráfico | ✅ Funciona |
-| Nitro y cámara lenta | ✅ Funciona |
-| Compra del primer coche | ✅ Funciona |
-| Guardado con el sistema de la PSP | ✅ Funciona |
-| Prólogo de la historia | 🟡 Completado en pruebas automáticas; falta jugarlo entero a mano |
-| Rivales y Lista Negra | 🟡 En pruebas |
-| Persecuciones, arresto y multa | 🟡 En pruebas |
-| Tienda de mejoras | 🟡 En pruebas |
-| Choques, objetos rompibles, chispas y humo | 🟡 En pruebas |
-| Luz de los coches | 🟡 Funciona; falta compararla con el original |
-| Cámaras y marcador | 🟡 Funcionan en el emulador, con el retrovisor |
-| Escenas de la historia | 🟡 En pruebas: la mayoría ya se reproduce hasta el final |
-| Rendimiento | 🟡 En optimización |
-| Sonido: motores, efectos, música y voces | 🟡 Funciona en el emulador; falta medirlo en la consola |
-| Vídeos de la historia | 🟡 Se ven en el emulador, con sonido |
-| Lluvia y niebla | 🟡 Funcionan en el emulador |
-| Reflejos | 🟡 En los coches, y de las luces en el asfalto mojado, en el emulador; faltan el cielo y los edificios en el asfalto |
-| Dinero: compras, multas y premios de carrera | 🟡 Comprobado en el emulador, también tras guardar y cargar |
+Sin overclock: ARK-4 con el reloj en Auto (333 MHz).
 
 ## Capturas
 
 ![Nuevo: color del juego original](capturas/66-tono-de-color.png)
 
-*Nuevo: el tono amarillo del juego original, calculado con sus propios valores. Probado en el emulador PPSSPP.*
+*Nuevo: filtro amarillo original (emulador).*
 
 | | |
 |---|---|
@@ -252,7 +157,6 @@ El límite es el procesador, y ahí se centra el trabajo actual. Los datos se ob
 2. Corregir pequeños fallos visuales.
 3. Seguir con la historia.
 4. Estabilidad en sesiones largas.
-5. Reflejos y retrovisor.
 
 ## Compatibilidad prevista
 
