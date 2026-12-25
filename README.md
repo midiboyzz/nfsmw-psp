@@ -36,6 +36,18 @@ Pending, by topic:
 
 Some of the functions already written are still being tested.
 
+## Versions
+
+There is nothing to download yet: these are the versions of the work in progress.
+
+| Version | Date | What changes |
+|---|---|---|
+| **0.1.2** | 25 December 2026 | Colour correction: the yellow tone and the contrast of the original game |
+| 0.1.1 | 25 December 2026 | Sound, music and voices; rain and fog; buildings no longer disappear |
+| 0.1.0 | 24 December 2026 | First version tested on a real PSP: menu, city, races and police, without sound |
+
+Versions 0.1.1 and 0.1.2 have only been tested in the PPSSPP emulator.
+
 ## Performance on a real PSP-2000
 
 | | 24 December 2026 | 25 December 2026 |
@@ -68,7 +80,8 @@ The processor is the limit, and the current work is there. The figures come from
 | Performance | 🟡 Being optimised |
 | Sound: engines, effects, music and voices | 🟡 Works in the emulator; still to be measured on the console |
 | Videos | 🔴 To do |
-| Reflections and rain | 🔴 To do |
+| Rain and fog | 🟡 Work in the emulator |
+| Reflections | 🔴 To do |
 
 ## Pictures
 
@@ -95,7 +108,7 @@ The processor is the limit, and the current work is there. The figures come from
 2. Fixing small visual glitches.
 3. More of the story.
 4. Stability in long sessions.
-5. Reflections, rain and mirror.
+5. Reflections and mirror.
 
 ## Planned compatibility
 
@@ -153,6 +166,18 @@ Pendientes, por tema:
 
 Parte de las funciones escritas todavía está en pruebas.
 
+## Versiones
+
+Todavía no hay descarga: son las versiones del trabajo en curso.
+
+| Versión | Fecha | Qué cambia |
+|---|---|---|
+| **0.1.2** | 25 de diciembre de 2026 | Corrección de color: el tono amarillo y el contraste del juego original |
+| 0.1.1 | 25 de diciembre de 2026 | Sonido, música y voces; lluvia y niebla; los edificios ya no desaparecen |
+| 0.1.0 | 24 de diciembre de 2026 | Primera versión probada en una PSP real: menú, ciudad, carreras y policía, sin sonido |
+
+Las versiones 0.1.1 y 0.1.2 solo se han probado en el emulador PPSSPP.
+
 ## Rendimiento en una PSP-2000 real
 
 | | 24 de diciembre de 2026 | 25 de diciembre de 2026 |
@@ -185,7 +210,8 @@ El límite es el procesador, y ahí se centra el trabajo actual. Los datos se ob
 | Rendimiento | 🟡 En optimización |
 | Sonido: motores, efectos, música y voces | 🟡 Funciona en el emulador; falta medirlo en la consola |
 | Vídeos | 🔴 Pendiente |
-| Reflejos y lluvia | 🔴 Pendiente |
+| Lluvia y niebla | 🟡 Funcionan en el emulador |
+| Reflejos | 🔴 Pendiente |
 
 ## Capturas
 
@@ -212,7 +238,7 @@ El límite es el procesador, y ahí se centra el trabajo actual. Los datos se ob
 2. Corregir pequeños fallos visuales.
 3. Seguir con la historia.
 4. Estabilidad en sesiones largas.
-5. Reflejos, lluvia y retrovisor.
+5. Reflejos y retrovisor.
 
 ## Compatibilidad prevista
 
