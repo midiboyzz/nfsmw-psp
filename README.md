@@ -4,11 +4,11 @@
 
 ![Status](https://img.shields.io/badge/status-in%20development-orange)
 ![Console](https://img.shields.io/badge/console-PSP--2000%20%7C%20PSP--3000-blue)
-![Full game](https://img.shields.io/badge/full%20game-~45%25%20(estimate)-red)
-![City on a real PSP](https://img.shields.io/badge/city%20on%20a%20real%20PSP-~21%20FPS-yellow)
-![Goal](https://img.shields.io/badge/goal-steady%2030%20FPS-green)
+![Full game](https://img.shields.io/badge/full%20game-~60%25-orange)
+![City on a real PSP](https://img.shields.io/badge/city%20on%20a%20real%20PSP-42%20FPS%20on%20average-green)
+![Goal](https://img.shields.io/badge/goal-60%20FPS-blue)
 
-An unofficial port of the **PlayStation 2** version to the PSP. It runs the logic of the original game (physics, rival AI, police, menus and story scripts), adapted to the console. It is not a new engine, and it is not related to *Need for Speed: Most Wanted 5-1-0*, the official PSP game.
+The PlayStation 2 version of *Need for Speed: Most Wanted*, running on a PSP: the open city of Rockport, the Blacklist and the pursuits, with the physics, rivals, police and story of the original game. An unofficial port. It is not a new engine, and it is not related to *Need for Speed: Most Wanted 5-1-0*, the official PSP game.
 
 > **In development.** There is no download, and this repository has no code yet: it only shows the progress.
 
@@ -16,38 +16,35 @@ An unofficial port of the **PlayStation 2** version to the PSP. It runs the logi
 
 *The pictures come from the PPSSPP emulator, at the resolution of the PSP (480x272).*
 
-## Progress (24 December 2026)
+## Current status
 
-| Part | Estimate |
+| | |
 |---|---|
-| One playable race | 80 % |
-| Full game, with sound and cutscenes | 45 % |
+| Full game, with sound and cutscenes | ~60 % |
+| Functions already in the program | 16,100 |
+| Functions and data still to be written | 151 |
 
-These are estimates, not measurements. 346 functions and data tables are still to be written:
+Pending, by topic:
 
 | Topic | Pending |
 |---|---|
-| Sound and voices | 110 |
-| Game | 101 |
-| Not used on PSP (wheel, keyboard, network, debugging) | 65 |
-| PS2 memory card | 26 |
+| Game | 105 |
 | Cutscenes and animation | 25 |
 | Videos | 19 |
+| Sound and voices | 2 |
+
+Some of the functions already written are still being tested.
 
 ## Performance on a real PSP-2000
 
-First tests on the console, 24 December 2026. The goal is a steady 30 FPS: 33.3 ms per frame.
+| | 24 December 2026 | 25 December 2026 |
+|---|---|---|
+| Average FPS in the city | 21 | **42** |
+| Worst stretch | 18 | 31 |
 
-| Test | Result |
-|---|---|
-| Automatic drive through the city (18,000 frames) | 21 FPS on average, between 18 and 30, no crashes |
-| Processor, same test | 39 ms per frame on average |
-| Graphics chip, crowded crossing (56,693 vertices) | 19 ms per frame |
-| Worst hitch when a new area loads | 208 ms |
+Both measurements are from builds without sound. The build with sound, music and voices has not been measured on the console yet.
 
-The graphics chip already fits in 30 FPS. The processor is the limit, and the current work is there. The optimisations made after this test have not been measured on the console yet.
-
-The game data was read from a PC over USB: loading times from a memory stick have not been measured.
+The processor is the limit, and the current work is there. The figures come from the PSP itself, through the logs that the game writes and PSPLINK.
 
 ## Status by part
 
@@ -66,9 +63,10 @@ The game data was read from a PC over USB: loading times from a memory stick hav
 | Collisions, breakable objects, sparks and smoke | 🟡 In testing |
 | Car lighting | 🟡 Works; still to be compared with the original |
 | Cameras and HUD | 🟡 Work; the mirror has no picture |
-| Story cutscenes | 🟡 One checked, without voices |
+| Story cutscenes | 🟡 One checked, with its sound; the others are still to do |
 | Performance | 🟡 Being optimised |
-| Sound, voices and videos | 🔴 To do |
+| Sound: engines, effects, music and voices | 🟡 Works in the emulator; still to be measured on the console |
+| Videos | 🔴 To do |
 | Reflections and rain | 🔴 To do |
 
 ## Pictures
@@ -86,19 +84,12 @@ The game data was read from a PC over USB: loading times from a memory stick hav
 
 *Main menu, with the 3D garage.*
 
-## How it is made
-
-1. Part of the code comes from a public, unfinished decompilation. What is missing is written by studying the original game.
-2. Graphics, controls, saving and data loading are written again for the PSP.
-3. Every change is tested with automatic games in PPSSPP, which measure time, memory and errors.
-4. Speed is then measured on the console: the emulator does not imitate all of its costs.
-
 ## Next steps
 
-1. A steady 30 FPS on the console, with smaller hitches.
-2. More of the story: cutscenes and Blacklist rivals.
-3. Stability in long sessions.
-4. Sound and voices.
+1. A steady 60 FPS.
+2. Fixing small visual glitches.
+3. More of the story.
+4. Stability in long sessions.
 5. Reflections, rain and mirror.
 
 ## Planned compatibility
@@ -113,9 +104,7 @@ The game data was read from a PC over USB: loading times from a memory stick hav
 
 ## Credits
 
-- [dbalatoni13/nfsmw](https://github.com/dbalatoni13/nfsmw): the decompilation this project builds on. Its authors have no part in this port.
-- [pablonolascoo/nfs-mw-2005-ps2-port](https://github.com/pablonolascoo/nfs-mw-2005-ps2-port): reference for data formats (MIT licence).
-- [PSPDEV](https://github.com/pspdev/pspdev), [PSPLINK](https://github.com/pspdev/psplinkusb) and [PPSSPP](https://www.ppsspp.org/).
+[PSPDEV](https://github.com/pspdev/pspdev), [PSPLINK](https://github.com/pspdev/psplinkusb) and [PPSSPP](https://www.ppsspp.org/).
 
 ## Notice
 

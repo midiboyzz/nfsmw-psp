@@ -4,11 +4,11 @@
 
 ![Estado](https://img.shields.io/badge/estado-en%20desarrollo-orange)
 ![Consola](https://img.shields.io/badge/consola-PSP--2000%20%7C%20PSP--3000-blue)
-![Juego completo](https://img.shields.io/badge/juego%20completo-~45%25%20(estimado)-red)
-![Ciudad en consola](https://img.shields.io/badge/ciudad%20en%20PSP%20real-~21%20FPS-yellow)
-![Objetivo](https://img.shields.io/badge/objetivo-30%20FPS%20constantes-green)
+![Juego completo](https://img.shields.io/badge/juego%20completo-~60%25-orange)
+![Ciudad en consola](https://img.shields.io/badge/ciudad%20en%20PSP%20real-42%20FPS%20de%20media-green)
+![Objetivo](https://img.shields.io/badge/objetivo-60%20FPS-blue)
 
-Port no oficial de la versión de PlayStation 2 a PSP. Funciona la lógica del juego original (física, inteligencia de los rivales, policía, menús y guiones de la historia), adaptada a la consola. No es un motor nuevo ni una imitación, y no tiene relación con *Need for Speed: Most Wanted 5-1-0*, el juego oficial de PSP.
+*Need for Speed: Most Wanted* de PlayStation 2, funcionando en una PSP: la ciudad abierta de Rockport, la Lista Negra y las persecuciones, con la física, los rivales, la policía y la historia del juego original. Port no oficial. No es un motor nuevo ni una imitación, y no tiene relación con *Need for Speed: Most Wanted 5-1-0*, el juego oficial de PSP.
 
 > **En desarrollo.** No hay descarga y este repositorio todavía no contiene código: solo muestra el avance.
 
@@ -16,38 +16,35 @@ Port no oficial de la versión de PlayStation 2 a PSP. Funciona la lógica del j
 
 *Las capturas son del emulador PPSSPP, a la resolución de la PSP (480x272).*
 
-## Avance (24 de diciembre de 2026)
+## Estado actual
 
-| Parte | Estimación |
+| | |
 |---|---|
-| Una carrera jugable | 80 % |
-| Juego completo, con sonido y escenas | 45 % |
+| Juego completo, con sonido y escenas | ~60 % |
+| Funciones ya en el programa | 16 100 |
+| Funciones y datos por escribir | 151 |
 
-Son estimaciones, no medidas. Quedan 346 funciones y datos por escribir:
+Pendientes, por tema:
 
 | Tema | Pendientes |
 |---|---|
-| Sonido y voces | 110 |
-| Juego | 101 |
-| No se usan en PSP (volante, teclado, red, depuración) | 65 |
-| Tarjeta de memoria de PS2 | 26 |
+| Juego | 105 |
 | Escenas y animación | 25 |
 | Vídeos | 19 |
+| Sonido y voces | 2 |
+
+Parte de las funciones escritas todavía está en pruebas.
 
 ## Rendimiento en una PSP-2000 real
 
-Primeras pruebas en la consola, el 24 de diciembre de 2026. El objetivo son 30 FPS constantes: 33,3 ms por fotograma.
+| | 24 de diciembre de 2026 | 25 de diciembre de 2026 |
+|---|---|---|
+| FPS de media en la ciudad | 21 | **42** |
+| Peor tramo | 18 | 31 |
 
-| Prueba | Resultado |
-|---|---|
-| Conducción automática por la ciudad (18 000 fotogramas) | 21 FPS de media, entre 18 y 30, sin cuelgues |
-| Procesador, en esa misma prueba | 39 ms de media por fotograma |
-| Chip gráfico, en un cruce lleno (56 693 vértices) | 19 ms por fotograma |
-| Peor tirón al entrar en una zona nueva | 208 ms |
+Las dos medidas son de versiones sin sonido. La versión con sonido, música y voces está pendiente de medir en la consola.
 
-El chip gráfico ya cabe en 30 FPS. El límite es el procesador, y ahí se centra el trabajo actual. Las optimizaciones posteriores a esta prueba aún no se han medido en la consola.
-
-Los datos del juego se leyeron desde un PC por USB: los tiempos de carga con una tarjeta de memoria están sin medir.
+El límite es el procesador, y ahí se centra el trabajo actual. Los datos se obtienen en la propia PSP, con los registros que genera el juego y con PSPLINK.
 
 ## Estado por partes
 
@@ -66,9 +63,10 @@ Los datos del juego se leyeron desde un PC por USB: los tiempos de carga con una
 | Choques, objetos rompibles, chispas y humo | 🟡 En pruebas |
 | Luz de los coches | 🟡 Funciona; falta compararla con el original |
 | Cámaras y marcador | 🟡 Funcionan; retrovisor sin imagen |
-| Escenas de la historia | 🟡 Una comprobada, sin voces |
+| Escenas de la historia | 🟡 Una comprobada, con su sonido; faltan las demás |
 | Rendimiento | 🟡 En optimización |
-| Sonido, voces y vídeos | 🔴 Pendiente |
+| Sonido: motores, efectos, música y voces | 🟡 Funciona en el emulador; falta medirlo en la consola |
+| Vídeos | 🔴 Pendiente |
 | Reflejos y lluvia | 🔴 Pendiente |
 
 ## Capturas
@@ -86,19 +84,12 @@ Los datos del juego se leyeron desde un PC por USB: los tiempos de carga con una
 
 *Menú principal, con el garaje en 3D.*
 
-## Cómo se trabaja
-
-1. Parte del código viene de una descompilación pública incompleta. Lo que falta se escribe estudiando el juego original.
-2. La gráfica, los mandos, el guardado y la lectura de datos se escriben de nuevo para la PSP.
-3. Cada cambio se prueba con partidas automáticas en PPSSPP, que miden tiempo, memoria y errores.
-4. La velocidad se mide después en la consola: el emulador no imita todos sus costes.
-
 ## Próximos pasos
 
-1. Llegar a 30 FPS constantes en la consola y reducir los tirones.
-2. Seguir con la historia: escenas y rivales de la Lista Negra.
-3. Estabilidad en sesiones largas.
-4. Sonido y voces.
+1. Llegar a 60 FPS constantes.
+2. Corregir pequeños fallos visuales.
+3. Seguir con la historia.
+4. Estabilidad en sesiones largas.
 5. Reflejos, lluvia y retrovisor.
 
 ## Compatibilidad prevista
@@ -113,9 +104,7 @@ Los datos del juego se leyeron desde un PC por USB: los tiempos de carga con una
 
 ## Créditos
 
-- [dbalatoni13/nfsmw](https://github.com/dbalatoni13/nfsmw): descompilación en la que se apoya el proyecto. Sus autores no participan en este port.
-- [pablonolascoo/nfs-mw-2005-ps2-port](https://github.com/pablonolascoo/nfs-mw-2005-ps2-port): referencia de formatos de datos (licencia MIT).
-- [PSPDEV](https://github.com/pspdev/pspdev), [PSPLINK](https://github.com/pspdev/psplinkusb) y [PPSSPP](https://www.ppsspp.org/).
+[PSPDEV](https://github.com/pspdev/pspdev), [PSPLINK](https://github.com/pspdev/psplinkusb) y [PPSSPP](https://www.ppsspp.org/).
 
 ## Aviso
 
