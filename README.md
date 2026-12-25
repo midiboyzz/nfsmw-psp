@@ -13,7 +13,7 @@ The PlayStation 2 version of *Need for Speed: Most Wanted*, running on a PSP: th
 
 > **In development.** There is no download, and this repository has no code yet: it only shows the progress.
 
-![Race against Razor, in the PPSSPP emulator](capturas/gif-carrera.gif)
+![Race against Razor, in the PPSSPP emulator](capturas/gif-bmw-razor.gif)
 
 *This is a GIF recorded in the emulator: it does not show the real performance of the port on a PSP.*
 
@@ -106,7 +106,7 @@ A fan project, not related to Electronic Arts. Need for Speed and its contents b
 
 > **En desarrollo.** No hay descarga y este repositorio todavía no contiene código: solo muestra el avance.
 
-![Carrera contra Razor, en el emulador PPSSPP](capturas/gif-carrera.gif)
+![Carrera contra Razor, en el emulador PPSSPP](capturas/gif-bmw-razor.gif)
 
 *Esto es un GIF grabado en el emulador: no muestra el rendimiento real del port en una PSP.*
 
