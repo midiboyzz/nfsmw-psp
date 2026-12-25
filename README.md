@@ -72,6 +72,10 @@ The processor is the limit, and the current work is there. The figures come from
 
 ## Pictures
 
+![New: colour of the original game](capturas/66-tono-de-color.png)
+
+*New: the yellow tone of the original game, computed with its own values. Tested in the PPSSPP emulator.*
+
 | | |
 |---|---|
 | ![Start of a race](capturas/17-hud-en-carrera.png) | ![Free roam](capturas/25-ciudad-libre.png) |
@@ -184,6 +188,10 @@ El límite es el procesador, y ahí se centra el trabajo actual. Los datos se ob
 | Reflejos y lluvia | 🔴 Pendiente |
 
 ## Capturas
+
+![Nuevo: color del juego original](capturas/66-tono-de-color.png)
+
+*Nuevo: el tono amarillo del juego original, calculado con sus propios valores. Probado en el emulador PPSSPP.*
 
 | | |
 |---|---|
