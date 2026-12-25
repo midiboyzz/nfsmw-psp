@@ -59,6 +59,8 @@ Versions 0.1.1 to 0.1.3 have only been tested in the PPSSPP emulator.
 | Average FPS in the city | 21 | **42** |
 | Worst stretch | 18 | 31 |
 
+**No overclocking.** Tested on ARK-4 with the CPU clock set to Auto, which lets the game ask for 333 MHz, the highest standard speed of the PSP. The first measurement was taken with a firmware setting that kept the console at 222 MHz, so a large part of the improvement comes from that change and not only from optimisation.
+
 Both measurements are from builds without sound. The build with sound, music and voices has not been measured on the console yet.
 
 The processor is the limit, and the current work is there. The figures come from the PSP itself, through the logs that the game writes and PSPLINK.
@@ -192,6 +194,8 @@ Las versiones 0.1.1 a 0.1.3 solo se han probado en el emulador PPSSPP.
 |---|---|---|
 | FPS de media en la ciudad | 21 | **42** |
 | Peor tramo | 18 | 31 |
+
+**Sin overclock.** Se prueba en ARK-4 con el reloj del procesador en Auto, que deja al juego pedir 333 MHz, la velocidad estándar más alta de la PSP. La primera medida se hizo con un ajuste del firmware que dejaba la consola a 222 MHz, así que gran parte de la mejora viene de ese cambio y no solo de optimizar.
 
 Las dos medidas son de versiones sin sonido. La versión con sonido, música y voces está pendiente de medir en la consola.
 
